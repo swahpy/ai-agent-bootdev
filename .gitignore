@@ -1,0 +1,5 @@
+.env
+.python-version
+.git/
+.venv/
+*/__pycache__/
